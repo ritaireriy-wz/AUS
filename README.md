@@ -116,8 +116,9 @@ Autonomous Driving	SAE J3016 taxonomy · ODD · L2 vs L3 responsibility & regula
 </details> <br/>
 Education
 	
-MSc Computer Science for Autonomous Systems	Eötvös Loránd University (ELTE), Budapest · 2026 – present · Stipendium Hungaricum
+MSc Computer Science for Autonomous Systems	Eötvös Loránd University (ELTE), Budapest · 2026 – present <br>
+· Stipendium Hungaricum
 BSc Business Information Technology	Strathmore University, Nairobi · First Class Honours, GPA 3.74 / 4.0
 <br/>
 Contact
-<p align="left"> <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" /></a> <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-0B1120?style=for-the-badge&logo=gmail&logoColor=white" /></a> </p> <p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:0F766E,50:12305A,100:0B1120" width="100%" alt="footer"/> </p>
+<p align="left"> <a href=https://www.linkedin.com/in/rita-irerii/><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" /></a> <a href="mailto:rita.ireriy@gmail.com"><img src="https://img.shields.io/badge/Email-0B1120?style=for-the-badge&logo=gmail&logoColor=white" /></a> </p> <p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:0F766E,50:12305A,100:0B1120" width="100%" alt="footer"/> </p>
