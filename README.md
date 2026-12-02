@@ -84,11 +84,11 @@ Human Factors in Traffic
 
 Three original field studies:
 
-Cognitive bias: inattentional blindness, expectancy and risk compensation.
-Error-inducing design: five features of the road environment that make mistakes more likely.
-Queue psychology: timed observation of a signalised crossing, measuring waits, red-light violations and impatience.
+Cognitive bias: inattentional blindness, expectancy and risk compensation. <br>
+Error-inducing design: five features of the road environment that make mistakes more likely. <br>
+Queue psychology: timed observation of a signalised crossing, measuring waits, red-light violations and impatience.<br>
 
-Human factors Road safety Behavioural research
+Human factors Road safety Behavioural research <br>
 
 </td> </tr> </table> <br/>
 Engineering & Industry
