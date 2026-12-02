@@ -1,10 +1,10 @@
 <!-- ============================== HEADER ============================== --> <p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&color=0:0B1120,50:12305A,100:0F766E&text=Rita%20Nyakio%20Ireri&fontSize=46&fontColor=E2E8F0&fontAlignY=36&desc=MSc%20Computer%20Science%20for%20Autonomous%20Systems%20%C2%B7%20ELTE%20Budapest&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="header"/> </p> <p align="center"> <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=900&color=5EEAD4&center=true&vCenter=true&width=720&lines=Vision-Language-Action+models+for+robot+manipulation;Deep+learning+from+first+principles+in+PyTorch;Signal+%26+image+restoration+in+MATLAB;Human+factors+of+automated+driving" alt="typing"/> </p> <p align="center"> <img src="https://img.shields.io/badge/ELTE-MSc%20Autonomous%20Systems-0B1120?style=for-the-badge&labelColor=12305A" /> <img src="https://img.shields.io/badge/Stipendium-Hungaricum%20Scholar-0B1120?style=for-the-badge&labelColor=0F766E" /> <img src="https://img.shields.io/badge/BSc-First%20Class%20Honours-0B1120?style=for-the-badge&labelColor=334155" /> </p> <br/>
 Profile
-based_in:     Budapest, Hungary
-studying:     MSc Computer Science for Autonomous Systems — Eötvös Loránd University (ELTE)
-researching:  Adaptive action chunking & replanning for Vision-Language-Action policies
-building:     Deep networks in PyTorch · DSP pipelines in MATLAB · full-stack apps in Django
-background:   BI engineering · RPA · data analytics (Coca-Cola Beverages Africa, Old Mutual, Kenya Power)
+based_in:     Budapest, Hungary <br>
+studying:     MSc Computer Science for Autonomous Systems — Eötvös Loránd University (ELTE) <br>
+researching:  Adaptive action chunking & replanning for Vision-Language-Action policies <br> 
+building:     Deep networks in PyTorch · DSP pipelines in MATLAB · full-stack apps in Django <br>
+background:   BI engineering · RPA · data analytics (Coca-Cola Beverages Africa, Old Mutual, Kenya Power) <br>
 
 I sit between robot learning, deep learning and human factors. My work asks how autonomous systems decide when to act and when to replan, and how people actually behave around them. I came to research from industry, where I built BI pipelines and automation that people used every day. I still want my research to end in something that works.
 
